@@ -1,0 +1,22 @@
+{
+    "jobs": [
+        {
+            "id": "1",
+            "title": "Jr. React Developer",
+            "salary": 50000,
+            "location": "Philippines, Tagum"
+        },
+        {
+            "id": "2",
+            "title": "Frontend Dummy",
+            "salary": 1000,
+            "location": "Philippines, Tagum"
+        },
+        {
+            "id": "3",
+            "title": "Backend",
+            "salary": 50000,
+            "location": "Philippines, Tagum"
+        }
+    ]
+}
